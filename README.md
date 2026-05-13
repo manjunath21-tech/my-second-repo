@@ -1,2 +1,2 @@
 # my-second-repo
-author - Manjunath Mk
+author - Manjunath Kaneri
